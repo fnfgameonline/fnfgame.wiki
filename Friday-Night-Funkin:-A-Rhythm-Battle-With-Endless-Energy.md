@@ -20,7 +20,7 @@ Over time, players can develop better hand-eye coordination and faster reactions
 
 ## Colorful Characters and Stages
 
-The game's visual presentation adds plenty of character to the musical battles. Boyfriend faces a range of opponents, while Girlfriend frequently appears during the performances. Characters have expressive movements that react to the music and help make each stage feel lively.
+<a href="https://fnf-games.io/">fnf</a>'s visual presentation adds plenty of character to the musical battles. Boyfriend faces a range of opponents, while Girlfriend frequently appears during the performances. Characters have expressive movements that react to the music and help make each stage feel lively.
 
 The cartoon-inspired design also complements the game's playful tone. Bright backgrounds and animated characters provide visual energy without interfering with the main note patterns.
 
